@@ -2,9 +2,9 @@
 title: Gerar nomes de anúncios
 description: Saiba como configurar modelos de nomenclatura, gerar nomes de anúncio consistentes e revisar ou personalizar nomes antes de enviar anúncios às plataformas de ativação compatíveis.
 role: User
-source-git-commit: 888a9509ed1c3705f67fbf541b38a49b7890ac7d
+source-git-commit: ebcabe360365478cdfcd52497049c2678c531810
 workflow-type: tm+mt
-source-wordcount: '1746'
+source-wordcount: '1872'
 ht-degree: 1%
 ---
 
@@ -36,11 +36,15 @@ Crie um modelo a partir do arquivo de convenção de nomenclatura existente e, e
 
 1. Abra o Projeto onde deseja usar o modelo.
 1. Vá para **[!UICONTROL Mais]** > **[!UICONTROL Configurações]**.
-1. Selecione **[!UICONTROL Configurar]** ao lado de **[!UICONTROL Modelo de nome do anúncio]**.
+1. Select **[!UICONTROL Configurar]** ao lado de **[!UICONTROL Modelo de nome do anúncio]**.
 
    Se os modelos já existirem, abra **[!UICONTROL Modelo de nome do anúncio]** e selecione **[!UICONTROL Criar modelo]**.
 
-1. Selecione **[!UICONTROL Selecionar arquivo]** na caixa de diálogo **[!UICONTROL Carregar arquivo]**.
+   Em Configurações, **[!UICONTROL Configurar]** aparece ao lado de **[!UICONTROL Modelo de nome de anúncio]**:
+
+   ![Área de modelo de nome de anúncio em Configurações com um botão Configurar.](images/ad-naming-01-settings.png)
+
+1. **[!UICONTROL Arquivo Select]** do Select na caixa de diálogo **[!UICONTROL Carregar arquivo]**.
 1. Escolha seu arquivo do Excel.
 
    Como alternativa, arraste o arquivo para a área de upload. Enquanto **[!UICONTROL Analisando sua planilha...]** é exibido, os campos e valores são mapeados para seu modelo. Aguarde alguns minutos para a conclusão da análise.
@@ -48,6 +52,10 @@ Crie um modelo a partir do arquivo de convenção de nomenclatura existente e, e
 1. Revise os campos, os valores permitidos e a **[!UICONTROL Visualização do nome do anúncio]**.
 
    A visualização usa valores de amostra, não os detalhes de um anúncio específico.
+
+   O editor mostra a visualização, o separador, os campos ordenados, as regras e o seletor de plataforma do modelo extraído:
+
+   ![Editor de modelo de nomenclatura com uma visualização de nome de anúncio, separador de sublinhado, 12 campos ordenados, Regras de modelo, Plataformas preferenciais e controles Salvar e Cancelar.](images/ad-naming-04-template-editor.png)
 
 1. Selecione **[!UICONTROL Salvar]**.
 
@@ -81,7 +89,9 @@ Edite um modelo salvo para ajustar seu nome, campos, separador ou regras.
 
    Para o campo de texto livre `creativeVersion`, insira esta regra de exemplo: `Use the experience name as a starting value, with spaces removed.`
 
-1. Selecione **[!UICONTROL Salvar]** na caixa de diálogo do campo.
+   ![Edite uma caixa de diálogo de campo com o Tipo definido como Texto livre, o Nome definido como creativeVersion, a regra de exemplo para usar o nome da experiência com espaços removidos e um botão Salvar.](images/ad-naming-06-free-text-field.png)
+
+1. Select **[!UICONTROL Salvar]** na caixa de diálogo de campo.
 
    Repita a revisão de campo para quaisquer outros campos que precisem de alterações.
 
@@ -89,7 +99,7 @@ Edite um modelo salvo para ajustar seu nome, campos, separador ou regras.
 
    Por exemplo, digite `Remove spaces from Product and Campaign values.`
 
-1. Selecione **[!UICONTROL Salvar]** na parte superior da página.
+1. Select **[!UICONTROL Salvar]** na parte superior da página.
 
 A visualização reflete a ordem e o separador de campos atualizados. Para verificar as alterações salvas, abra o template novamente.
 
@@ -105,7 +115,7 @@ Os gerentes de sistema definem o modelo padrão para cada plataforma dentro de u
 1. Vá para **[!UICONTROL Mais]** > **[!UICONTROL Configurações]** > **[!UICONTROL Modelo de nome do anúncio]**.
 1. Abra o menu de três pontos ao lado do modelo.
 1. Selecione **[!UICONTROL Editar]**.
-1. Selecione uma ou mais plataformas em **[!UICONTROL Plataformas preferenciais]**, na parte inferior do editor.
+1. Select uma ou mais plataformas em **[!UICONTROL Plataformas preferenciais]** na parte inferior do editor.
 1. Selecione **[!UICONTROL Salvar]**.
 
 Cada plataforma tem um modelo padrão por projeto. Você pode atribuir o mesmo modelo a várias plataformas.
@@ -133,11 +143,15 @@ Ao criar uma ativação pela primeira vez, o nome inicial de cada anúncio depen
 1. Adicione suas experiências a uma ativação.
 1. Complete a configuração da plataforma e todas as informações necessárias, incluindo cópia, call-to-action (CTA) e URL do site.
 1. Verifique se as experiências têm os metadados necessários para sua convenção de nomenclatura.
-1. Selecione **[!UICONTROL Gerar nome do anúncio]** acima da tabela de ativação.
+1. Select **[!UICONTROL Gerar nome do anúncio]** acima da tabela de ativação.
 
    Aguarde a conclusão de **[!UICONTROL Geração de nomes de anúncio]** antes de examinar os resultados.
 
 1. Revise a coluna **[!UICONTROL Nome do anúncio]**.
+
+   O exemplo mostra **[!UICONTROL Gerar nome do anúncio]**, linhas marcadas como **[!UICONTROL Prontas para ativação]** e **[!UICONTROL Enviar para plataformas]**. Os nomes dos anúncios exibidos estão truncados.
+
+   ![Tabela de ativação com quatro anúncios de imagem Meta marcados como Pronto para ativar e Gerar nome de anúncio e Enviar para controles de plataformas.](images/ad-naming-11-ready-to-activate.png)
 
 A geração se aplica a todos os anúncios nas plataformas com um modelo atribuído, exceto anúncios com [substituições de nome personalizado](#use-a-custom-ad-name). Os nomes não são gerados automaticamente ao abrir a tabela.
 
@@ -153,8 +167,8 @@ Para localizar nomes que precisam de correções, procure os espaços reservados
 
 ![Tabela de ativação com um aviso de valores ausentes, marcados marcadores de posição de mercado na coluna Nome do anúncio e status Precisa de atenção.](images/ad-names-missing-values.png)
 
-1. Selecione a linha do anúncio na tabela de ativação.
-1. Selecione **[!UICONTROL Editar nome do anúncio]**.
+1. Select a linha do anúncio na tabela de ativação.
+1. Select **[!UICONTROL Editar nome do anúncio]**.
 1. Atualize os menus suspensos ou campos de texto relevantes.
 1. Selecione **[!UICONTROL Salvar]**.
 
@@ -166,8 +180,8 @@ Verifique o nome atualizado em relação à sua convenção.
 
 Nomes de anúncios idênticos na mesma plataforma são sinalizados como duplicatas potenciais.
 
-1. Selecione um dos anúncios afetados.
-1. Selecione **[!UICONTROL Editar nome do anúncio]**.
+1. O Select é um dos anúncios afetados.
+1. Select **[!UICONTROL Editar nome do anúncio]**.
 1. Altere o nome para que os dois nomes sejam diferentes.
 1. Selecione **[!UICONTROL Salvar]**.
 
@@ -177,8 +191,8 @@ O aviso de possível duplicação é apagado depois que os nomes se tornam difer
 
 Use a edição em massa para aplicar uma correção compartilhada, preservando valores diferentes entre os anúncios.
 
-1. Marque os anúncios usando as caixas de seleção de linha.
-1. Selecione **[!UICONTROL Editar nome do anúncio]** na barra de ferramentas de seleção.
+1. Select os anúncios usando as caixas de seleção de linha.
+1. Select **[!UICONTROL Edite o nome do anúncio]** na barra de ferramentas de seleção.
 1. Altere somente os campos que precisam do mesmo valor nos anúncios selecionados.
 
    **[!UICONTROL Valores mistos]** significa que os anúncios selecionados atualmente têm valores diferentes para um campo. Deixe esse campo intacto para preservar o valor de cada anúncio.
@@ -203,8 +217,8 @@ Por exemplo, alterar apenas a persona de `OutdoorBeginners` para `Adventurers` p
 
 Use uma substituição para substituir todo o nome gerado por um nome personalizado, em vez de editar campos de modelo individuais.
 
-1. Selecione a linha do anúncio.
-1. Selecione **[!UICONTROL Editar nome do anúncio]**.
+1. Select a linha do anúncio.
+1. Select **[!UICONTROL Editar nome do anúncio]**.
 1. Ative **[!UICONTROL Substituir nomes de anúncios]**.
 1. Insira o nome personalizado.
 1. Selecione **[!UICONTROL Salvar]**.
@@ -220,7 +234,7 @@ Para retornar à nomeação baseada em modelo, siga estas etapas:
 1. Abra **[!UICONTROL Editar nome do anúncio]** para o anúncio.
 1. Desative **[!UICONTROL Substituir nomes de anúncios]**.
 1. Selecione **[!UICONTROL Salvar]**.
-1. Selecione **[!UICONTROL Gerar nome do anúncio]** acima da tabela de ativação.
+1. Select **[!UICONTROL Gerar nome do anúncio]** acima da tabela de ativação.
 
 Essa ação também gera novamente nomes para outros anúncios na tabela que têm um modelo atribuído e nenhuma substituição de nome personalizado.
 
@@ -228,13 +242,13 @@ Essa ação também gera novamente nomes para outros anúncios na tabela que tê
 
 Ao editar uma tabela de ativação, um aviso será exibido se um modelo que ele usa tiver sido alterado ou excluído.
 
-Se o modelo tiver sido alterado, revise o modelo atualizado antes de gerar os nomes novamente. Selecione **[!UICONTROL Gerar nome do anúncio]** para aplicá-lo.
+Se o modelo tiver sido alterado, revise o modelo atualizado antes de gerar os nomes novamente. Select **[!UICONTROL Gerar nome do anúncio]** para aplicá-lo.
 
 Se o modelo tiver sido excluído ou você precisar de uma substituição, siga estas etapas:
 
 1. Peça a um gerente de sistema para atribuir um modelo de substituição à plataforma afetada no mesmo Projeto.
 1. Retorne à tabela de ativação.
-1. Selecione **[!UICONTROL Gerar nome do anúncio]**.
+1. Select **[!UICONTROL Gerar nome do anúncio]**.
 1. Revise os nomes atualizados.
 
 Os nomes com substituições ativadas permanecem inalterados durante a regeneração.
