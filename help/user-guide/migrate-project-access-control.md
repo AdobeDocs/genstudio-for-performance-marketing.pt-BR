@@ -62,7 +62,7 @@ Prepare um mapeamento de grupos de usuários, perfis de produtos, projetos e tar
 
 Os gerentes de sistema podem criar e publicar diretrizes de marca em qualquer projeto que possam acessar. Os usuários podem navegar pelas marcas publicadas nos projetos para os quais são convidados. A navegação entre projetos não adiciona automaticamente uma referência de marca ao projeto atual.
 
-Consulte [Provisionamento de produto](product-provisioning.md), [Funções e permissões de usuário](user-roles.md) e [Gerenciar projetos no armazenamento comercial](https://helpx.adobe.com/enterprise/using/projects-in-business-storage.html) para as tarefas de administração correspondentes.
+Consulte [Provisionamento de produto](product-provisioning.md), [Funções e permissões de usuário](user-roles.md) e [Gerenciar projetos no armazenamento comercial](https://helpx.adobe.com/br/enterprise/using/projects-in-business-storage.html) para as tarefas de administração correspondentes.
 
 Na caixa de diálogo **[!UICONTROL Convidar pessoas]**, verifique o grupo selecionado e a função do projeto antes de enviar um convite. Os exemplos a seguir mostram um convite do Editor e um convite do Comentarista.
 
