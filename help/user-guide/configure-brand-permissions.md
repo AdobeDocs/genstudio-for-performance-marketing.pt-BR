@@ -1,6 +1,6 @@
 ---
 title: Configurar permissões de marca
-description: Saiba mais sobre a atribuição de direitos para criadores e editores do GenStudio for Performance Marketing [!DNL Brand].
+description: Saiba como configurar o acesso ao Editor do projeto e o perfil de produto do System Manager para que os usuários possam criar, editar e publicar marcas em seus projetos pretendidos.
 level: Intermediate
 feature: Brand Personalization, Generative AI
 exl-id: fc33ecd3-4403-4045-87af-012a0377226c
@@ -29,28 +29,31 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
+source-git-commit: a0d4a8acdaa8d6af9530ef03e8121a92627ef831
 workflow-type: tm+mt
-source-wordcount: '801'
-ht-degree: 4%
+source-wordcount: '776'
+ht-degree: 3%
 ---
 # Atribuir [!DNL Brand] permissões
 
->[!IMPORTANT]
+Com o controle de acesso baseado em projeto no [!DNL GenStudio for Performance Marketing], um projeto pode conter uma ou mais marcas. Os usuários que atendem aos dois requisitos abaixo podem criar marcas em qualquer projeto para o qual são convidados como editores. Um projeto separado chamado `Adobe GenStudio Brands` não é necessário.
+
+Para criar, editar e publicar marcas em um projeto, um usuário precisa de:
+
+* Um convite para o projeto com a permissão de projeto **[!UICONTROL Editor]**.
+* Associação a um grupo de usuários atribuída ao perfil de produto **[!UICONTROL Adobe GenStudio system manager]**.
+
+O perfil do produto e a permissão do projeto atendem a diferentes objetivos. Atribuir o perfil de produto System Manager não substitui convidar o usuário ou seu grupo para o projeto pretendido como um Editor.
+
+>[!NOTE]
 >
->Este procedimento e seu vídeo estão obsoletos para organizações com controle de acesso baseado em projeto. As etapas de configuração de permissões de marca separadas abaixo não são mais necessárias para esse modelo.
+>Esta orientação se aplica a organizações com controle de acesso baseado em projeto ativado. Se sua organização não fez a transição, confirme a configuração aplicável com a equipe de conta da Adobe.
 
-Com o controle de acesso baseado em projetos no [!DNL GenStudio for Performance Marketing], os Gerentes de Sistema podem criar e publicar diretrizes de marca em qualquer projeto que possam acessar. Os usuários podem ver marcas publicadas nos projetos para os quais são convidados.
-
-Use [Funções e permissões de usuário](user-roles.md#project-access), [Trabalhar com projetos](work-with-projects.md) e [Marcas](guidelines/brands.md) para obter orientação baseada em projetos. Para obter a transição de uma organização existente, consulte [Migrar para o controle de acesso baseado em projeto](migrate-project-access-control.md).
-
-As etapas restantes descrevem a configuração herdada antes do controle de acesso baseado em projeto. Não os use para uma organização ativada. Se sua organização não fez a transição, confirme a configuração aplicável com a equipe de conta da Adobe.
-
-Adicionar usuários e grupos de usuários é uma tarefa básica comum a todos os produtos da Adobe com direitos gerenciados pela Admin Console. Consulte [Usuários do Adobe Admin Console](https://helpx.adobe.com/br/enterprise/using/users.html) no _Guia de administração de empresas e equipes_ para obter uma visão geral do gerenciamento de usuários e dos procedimentos para adicionar usuários e grupos de usuários.
-
-O vídeo obsoleto não está mais incorporado aqui. Em vez disso, use a orientação vinculada baseada em projeto.
+Um administrador do sistema da Adobe gerencia grupos de usuários e perfis de produtos na [Adobe Admin Console](https://helpx.adobe.com/enterprise/using/admin-console.html#Overview). Use as etapas abaixo para preparar um grupo e conceder aos seus membros acesso ao projeto em que eles gerenciarão as marcas.
 
 ## Etapa 1: Criar um grupo de usuários
+
+Use um grupo de usuários existente para os gerentes de marca ou crie um para as pessoas que precisam do mesmo perfil de produto e acesso ao projeto.
 
 **Para criar um grupo de usuários**:
 
@@ -58,7 +61,7 @@ O vídeo obsoleto não está mais incorporado aqui. Em vez disso, use a orienta�
 
 1. Clique em **[!UICONTROL Novo Grupo de Usuários]**. O pop-up _Criar um novo grupo de usuários_ é aberto.
 
-1. Adicione um nome informativo do grupo de usuários ao campo **[!UICONTROL Nome do grupo de usuários]** para identificar a finalidade do novo grupo. Por exemplo, &quot;Gerentes de marca&quot;.
+1. Adicione um nome informativo do grupo de usuários ao campo **[!UICONTROL Nome do grupo de usuários]** para identificar a finalidade do novo grupo. Por exemplo, `Brand managers`.
 
 1. Opcionalmente, adicione uma descrição do grupo e sua finalidade.
 
@@ -66,23 +69,23 @@ O vídeo obsoleto não está mais incorporado aqui. Em vez disso, use a orienta�
 
 Consulte [Gerenciar grupos de usuários](https://helpx.adobe.com/br/enterprise/using/user-groups.html) no _Guia de administração de empresas e equipes_.
 
-## Etapa 2: atribuir um perfil do GenStudio System Manager ao grupo de usuários
+## Etapa 2: atribuir o perfil de produto ao grupo de usuários {#step-2-assign-a-genstudio-system-manager-profile-to-the-user-group}
 
-Depois de criar um novo grupo de usuários e adicionar usuários, você pode atribuir o perfil do **Adobe GenStudio system manager** a esse grupo. O direito associado ao perfil atribuído fornece a todos os usuários neste grupo permissões do GenStudio [!DNL Brands] (criar, atualizar e excluir marcas).
+Atribua o perfil de produto **[!UICONTROL Adobe GenStudio system manager]** ao grupo de usuários. Os membros também precisam de acesso de Editor ao projeto pretendido antes de poderem criar, editar e publicar marcas no projeto.
 
 **Para atribuir um perfil ao grupo de usuários**:
 
-1. Navegue até o grupo de usuários recém-criado e clique na guia _Perfis de produto atribuídos_.
+1. Navegue até o grupo de usuários e selecione a guia **[!UICONTROL Perfis de produto atribuídos]**.
 
-1. Na guia _Perfis de produto atribuídos_, clique em **[!UICONTROL Atribuir perfil]**. A janela pop-up _Atribuir produtos e perfis_ é aberta.
+1. Select **[!UICONTROL Atribuir perfil]**. A janela pop-up **[!UICONTROL Atribuir produtos e perfis]** é aberta.
 
-1. Select `Adobe GenStudio` da lista _produtos Select_.
+1. Select **[!UICONTROL Adobe GenStudio]** da lista **[!UICONTROL produtos Select]**.
 
-1. Clique em **[!UICONTROL Aplicar]**. O pop-up _perfis de produto do Select_ é aberto, exibindo os perfis de produto associados ao Adobe GenStudio.
+1. Selecione **[!UICONTROL Aplicar]**. O pop-up **[!UICONTROL perfis de produto do Select]** é aberto.
 
-1. Selecione `Adobe GenStudio system manager`.
+1. Select **[!UICONTROL gerenciador de sistemas Adobe GenStudio]**.
 
-1. Clique em **[!UICONTROL Aplicar]**. O pop-up _Atribuir produtos e perfis_ é aberto, exibindo o perfil de produto do grupo de usuários recém-criado.
+1. Selecione **[!UICONTROL Aplicar]**. O pop-up **[!UICONTROL Atribuir produtos e perfis]** mostra o perfil de produto selecionado.
 
 1. Clique em **[!UICONTROL Salvar]**.
 
@@ -90,48 +93,38 @@ Consulte [Atribuir perfis de produto a grupos de usuários](https://helpx.adobe.
 
 ## Etapa 3: adicionar usuários ao grupo de usuários
 
-Para atribuir aos usuários a permissão para criar, editar e publicar [!DNL Brands], adicione-os ao grupo de usuários recém-criado.
-
->[!NOTE]
->
->Você deve adicionar pelo menos um usuário a este grupo de usuários antes de adicionar o grupo ao seu projeto.
+Adicione os usuários que gerenciarão marcas ao grupo com o perfil de produto System Manager. A associação de grupo fornece o perfil do produto; o acesso ao projeto é configurado separadamente.
 
 **Para adicionar usuários ao grupo de usuários**:
 
 1. No _Admin Console_, navegue até **[!UICONTROL Usuários]** > **[!UICONTROL Grupos de Usuários]**.
 
-1. Select o nome do grupo de usuários criado anteriormente. A janela pop-up _Adicionar usuários a este grupo de usuários_ é aberta.
+1. Select o nome do grupo de usuários. A janela pop-up _Adicionar usuários a este grupo de usuários_ é aberta.
 
-1. Adicione um usuário novo ou existente por nome de usuário ou endereço de email. Ao inserir um nome ou endereço de email para um usuário existente, esse campo é preenchido automaticamente com nomes correspondentes para usuários conhecidos que pertencem a esta Organização IMS. Saiba mais sobre como gerenciar grupos de usuários em [Gerenciar grupos de usuários](https://helpx.adobe.com/br/enterprise/using/user-groups.html) no _Guia de administração de empresas e equipes_.
+1. Adicione um usuário novo ou existente por nome de usuário ou endereço de email. Ao inserir um nome ou endereço de email para um usuário existente, esse campo é preenchido automaticamente com nomes correspondentes para usuários conhecidos que pertencem a essa organização da Adobe. Saiba mais sobre como gerenciar grupos de usuários em [Gerenciar grupos de usuários](https://helpx.adobe.com/br/enterprise/using/user-groups.html) no _Guia de administração de empresas e equipes_.
 
-Os usuários recebem as permissões de criação, edição e publicação do [!DNL Brand] dos gerenciadores de sistema do Adobe GenStudio quando adicionados ao grupo. Os usuários também recebem um convite automatizado por email para editar o projeto [!DNL Brands] do Adobe GenStudio for Performance Marketing.
+Adicionar usuários ao grupo não substitui o convite de projeto na etapa 5.
 
-## Etapa 4: Criar um projeto [!DNL Brands]
+## Etapa 4: Escolher o projeto {#step-4-create-a-brands-project}
 
-Um _projeto_ fornece um local de armazenamento onde usuários selecionados podem salvar ativos — neste caso, [!DNL Brands] ativos.
+Escolha o projeto que conterá as marcas. Use um projeto existente ou crie um projeto para o trabalho da sua equipe, se necessário. Não é necessário um nome de projeto específico.
 
-**Para criar um projeto [!DNL Brands] a partir da _guia Armazenamento_**:
-
-1. Navegue até a guia _Armazenamento_ na Admin Console.
-
-1. Clique em **[!UICONTROL Projetos]** na navegação lateral. A guia _Projetos_ é aberta.
-
-1. Clique em **[!UICONTROL Criar projeto]**. O pop-up _Novo projeto_ é aberto.
-
-1. Digite `Adobe GenStudio Brands` no campo de nome do projeto. Digite este nome de projeto exatamente como exibido aqui. Não inclua espaços extras nem altere a caixa da letra.
-
-1. Clique em **[!UICONTROL Create]**. A janela pop-up _Convidar para projeto_ é aberta.
-
-Consulte [Gerenciar projetos](https://helpx.adobe.com/br/enterprise/using/projects-in-business-storage.html) no _Guia de administração de empresas e equipes_.
+Consulte [Gerenciar projetos](https://helpx.adobe.com/enterprise/using/projects-in-business-storage.html) no _Guia de administração de empresas e equipes_.
 
 ## Etapa 5: Convidar grupo de usuários para projeto
 
-Agora você está pronto para adicionar o grupo de usuários que acabou de criar ao projeto `Adobe GenStudio [!DNL Brands]`.
+Convide o grupo com o perfil de produto System Manager para o projeto no qual seus membros criarão, editarão e publicarão marcas. Você também pode convidar membros de grupo individuais para o projeto como Editores.
 
-**Para convidar o grupo de usuários para o projeto recém-criado**:
+**Para convidar o grupo de usuários para o projeto**:
 
-1. No pop-up _Convidar para projeto_, adicione o grupo de usuários que você acabou de criar a este projeto.
+1. Abra a caixa de diálogo **[!UICONTROL Convidar pessoas]** do projeto pretendido.
 
-1. Escolha a opção de permissões **Pode editar**.
+1. Adicione o grupo de usuários com o perfil de produto System Manager.
 
-1. Clique em **[!UICONTROL Convidar]**.
+1. Select **[!UICONTROL Editor]** como permissão do projeto.
+
+1. Select **[!UICONTROL Convidar como editor]**.
+
+Confirme se os usuários pretendidos pertencem ao grupo e têm acesso de Editor ao projeto correto. Em seguida, eles podem selecionar esse projeto no [!DNL GenStudio for Performance Marketing] para criar, editar e publicar marcas.
+
+Consulte [Trabalhar com projetos](work-with-projects.md) para obter a seleção de projetos, [Marcas](guidelines/brands.md) para obter orientação sobre a marca e [Funções e permissões de usuário](user-roles.md#project-access) para obter a distinção entre funções de produto e acesso ao projeto.
