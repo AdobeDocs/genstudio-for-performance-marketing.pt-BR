@@ -29,22 +29,26 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '743'
+source-wordcount: '801'
 ht-degree: 4%
 ---
 # Atribuir [!DNL Brand] permissões
 
-Por padrão, os gerentes de sistema da GenStudio podem criar e editar [!DNL Brands]. As funções de editor de conteúdo e colaborador têm permissões de edição e criação, mas podem não exigir direitos de gerenciamento do sistema.
+>[!IMPORTANT]
+>
+>Este procedimento e seu vídeo estão obsoletos para organizações com controle de acesso baseado em projeto. As etapas de configuração de permissões de marca separadas abaixo não são mais necessárias para esse modelo.
 
-Para conceder aos editores de conteúdo e colaboradores esses direitos relacionados ao [!DNL Brand], um administrador do sistema do Adobe deve executar algumas tarefas de configuração adicionais na Adobe Admin Console. Consulte [Adobe Admin Console](https://helpx.adobe.com/br/enterprise/using/admin-console.html#Overview) em _Guia de administração de empresas e equipes_.
+Com o controle de acesso baseado em projetos no [!DNL GenStudio for Performance Marketing], os Gerentes de Sistema podem criar e publicar diretrizes de marca em qualquer projeto que possam acessar. Os usuários podem ver marcas publicadas nos projetos para os quais são convidados.
+
+Use [Funções e permissões de usuário](user-roles.md#project-access), [Trabalhar com projetos](work-with-projects.md) e [Marcas](guidelines/brands.md) para obter orientação baseada em projetos. Para obter a transição de uma organização existente, consulte [Migrar para o controle de acesso baseado em projeto](migrate-project-access-control.md).
+
+As etapas restantes descrevem a configuração herdada antes do controle de acesso baseado em projeto. Não os use para uma organização ativada. Se sua organização não fez a transição, confirme a configuração aplicável com a equipe de conta da Adobe.
 
 Adicionar usuários e grupos de usuários é uma tarefa básica comum a todos os produtos da Adobe com direitos gerenciados pela Admin Console. Consulte [Usuários do Adobe Admin Console](https://helpx.adobe.com/br/enterprise/using/users.html) no _Guia de administração de empresas e equipes_ para obter uma visão geral do gerenciamento de usuários e dos procedimentos para adicionar usuários e grupos de usuários.
 
-Assista a esta apresentação em vídeo ou siga as etapas abaixo.
-
->[!VIDEO](https://video.tv.adobe.com/v/3475002?captions=por_br&learn=on&enablevpops)
+O vídeo obsoleto não está mais incorporado aqui. Em vez disso, use a orientação vinculada baseada em projeto.
 
 ## Etapa 1: Criar um grupo de usuários
 
@@ -72,9 +76,9 @@ Depois de criar um novo grupo de usuários e adicionar usuários, você pode atr
 
 1. Na guia _Perfis de produto atribuídos_, clique em **[!UICONTROL Atribuir perfil]**. A janela pop-up _Atribuir produtos e perfis_ é aberta.
 
-1. Selecione `Adobe GenStudio` na lista _Selecionar produtos_.
+1. Select `Adobe GenStudio` da lista _produtos Select_.
 
-1. Clique em **[!UICONTROL Aplicar]**. O pop-up _Selecionar perfis de produto_ é aberto, exibindo os perfis de produto associados ao Adobe GenStudio.
+1. Clique em **[!UICONTROL Aplicar]**. O pop-up _perfis de produto do Select_ é aberto, exibindo os perfis de produto associados ao Adobe GenStudio.
 
 1. Selecione `Adobe GenStudio system manager`.
 
@@ -96,7 +100,7 @@ Para atribuir aos usuários a permissão para criar, editar e publicar [!DNL Bra
 
 1. No _Admin Console_, navegue até **[!UICONTROL Usuários]** > **[!UICONTROL Grupos de Usuários]**.
 
-1. Selecione o nome do grupo de usuários criado anteriormente. A janela pop-up _Adicionar usuários a este grupo de usuários_ é aberta.
+1. Select o nome do grupo de usuários criado anteriormente. A janela pop-up _Adicionar usuários a este grupo de usuários_ é aberta.
 
 1. Adicione um usuário novo ou existente por nome de usuário ou endereço de email. Ao inserir um nome ou endereço de email para um usuário existente, esse campo é preenchido automaticamente com nomes correspondentes para usuários conhecidos que pertencem a esta Organização IMS. Saiba mais sobre como gerenciar grupos de usuários em [Gerenciar grupos de usuários](https://helpx.adobe.com/br/enterprise/using/user-groups.html) no _Guia de administração de empresas e equipes_.
 
@@ -118,7 +122,7 @@ Um _projeto_ fornece um local de armazenamento onde usuários selecionados podem
 
 1. Clique em **[!UICONTROL Create]**. A janela pop-up _Convidar para projeto_ é aberta.
 
-Consulte [Gerenciar projetos](https://helpx.adobe.com/br/enterprise/using/projects-in-business-storage.html) no _Guia de administração de empresas e equipes_.
+Consulte [Gerenciar projetos](https://helpx.adobe.com/enterprise/using/projects-in-business-storage.html) no _Guia de administração de empresas e equipes_.
 
 ## Etapa 5: Convidar grupo de usuários para projeto
 

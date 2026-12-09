@@ -44,9 +44,9 @@ level_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '665'
+source-wordcount: '719'
 ht-degree: 0%
 ---
 # Introdução ao Adobe GenStudio for Performance Marketing
@@ -63,7 +63,13 @@ O GenStudio for Performance Marketing usa informações sobre sua marca e mercad
 
 Os gerentes de sistema configuram o Adobe GenStudio for Performance Marketing inserindo ou fazendo upload de informações específicas da organização. Essa preparação garante que editores de conteúdo e colaboradores possam usar efetivamente os recursos de IA gerativa para criar e revisar ativos de campanha. Depois que um administrador do sistema do Adobe provisiona a instância de produto da organização e atribui permissões de gerente de sistema do GenStudio, o gerente de sistema do GenStudio pode preparar a estrutura de IA gerativa subjacente do produto usando diretrizes.
 
-### Etapa 1: adicionar diretrizes
+### Etapa 1: confirmar o contexto de trabalho
+
+Comece com [provisionamento de produto](product-provisioning.md). Se a organização tiver o controle de acesso baseado em projeto ativado, confirme onde você trabalhará antes de criar as diretrizes. Consulte [Trabalhar com projetos](work-with-projects.md).
+
+Para uma organização existente em transição para o controle de acesso baseado em projeto, coordene a instalação com sua equipe de conta da Adobe usando a [orientação de migração do administrador](migrate-project-access-control.md). Não recrie recursos existentes como parte da primeira configuração.
+
+### Etapa 2: adicionar diretrizes
 
 As [diretrizes](/help/user-guide/guidelines/overview.md) da marca capturam as características da marca. Os recursos subjacentes de IA gerativa do GenStudio for Performance Marketing usam essas diretrizes para estabelecer medidas de proteção que orientam a geração de conteúdo. Você pode carregar documentos de [[!DNL Brands] diretriz](/help/user-guide/guidelines/brands.md) ou inserir manualmente informações sobre a marca.
 
@@ -82,15 +88,7 @@ As diretrizes abrangentes e focalizadas do [[!DNL Brands]](/help/user-guide/guid
 
 Um gerente de sistema da GenStudio pode preparar a estrutura de IA gerativa subjacente do produto inserindo ou fazendo upload manualmente dos requisitos específicos da marca de sua organização. Embora a configuração das diretrizes de marca de uma organização seja uma ação única, você pode revisar e aprimorar essas diretrizes com base na volatilidade, no crescimento e na alteração das circunstâncias do mercado de sua organização.
 
-### Etapa 2: configurar um projeto do Adobe Admin Console para o GenStudio [!DNL Brands]
-
-Os administradores do sistema devem concluir tarefas adicionais de configuração antes que os colaboradores possam editar ou criar [!DNL Brands]. Os administradores de sistema do Adobe executam estas tarefas no Adobe Admin Console:
-
-* Crie um novo grupo de usuários que inclua todos os usuários que precisam editar e criar direitos de [!DNL Brands].
-
-* Crie um novo projeto na Adobe Admin Console.
-
-Consulte [Atribuir permissões de marca](configure-brand-permissions.md).
+Com o controle de acesso baseado em projetos, os gerentes de sistema podem criar e publicar diretrizes de marca em qualquer projeto que possam acessar. Os usuários podem ver marcas publicadas nos projetos para os quais são convidados. O antigo procedimento de configuração de permissões de marca não é necessário para este modelo. Consulte [Marcas](/help/user-guide/guidelines/brands.md).
 
 ### Etapa 3: Fazer upload de modelos
 
@@ -100,7 +98,7 @@ Consulte [Trabalhar com modelos](/help/user-guide/templates/use-templates.md).
 
 ### Etapa 4: Fazer upload de ativos aprovados
 
-Os ativos aprovados em [!DNL Content] estão disponíveis para todos os editores do GenStudio for Performance Marketing. Você pode preencher [!DNL Content] com ativos para que os editores de conteúdo os usem na criação de novas experiências ou ativos.
+Preencha [!DNL Content] com ativos aprovados para que os editores de conteúdo os usem na criação de novas experiências ou ativos. Em organizações com controle de acesso baseado em projeto ativado, verifique o acesso ao projeto e ao item antes de presumir que outro editor pode usar um ativo.
 
 Consulte [Carregar ativos aprovados](/help/user-guide/content/manage-assets.md).
 

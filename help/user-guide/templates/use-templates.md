@@ -38,12 +38,14 @@ topic_v2:
     internal-label: Accessibility
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '1654'
+source-wordcount: '1696'
 ht-degree: 1%
 ---
 # Trabalhar com modelos
+
+Se o controle de acesso baseado em projeto estiver habilitado, [selecione seu projeto](/help/user-guide/work-with-projects.md) e verifique se o modelo necessário está disponível antes de criar uma experiência. Não presuma que um modelo compartilhado é de propriedade do projeto ativo ou que a alternância de projetos altera seu compartilhamento.
 
 O GenStudio for Performance Marketing permite que os criadores de conteúdo produzam conteúdo de marketing consistente na marca rapidamente usando _modelos_. Um modelo reduz significativamente o tempo e o esforço necessários para gerar novo conteúdo, fornecendo um ponto de partida que inclui layouts pré-configurados e elementos de design. Para começar, carregue um modelo personalizado em [!DNL Content] ou use um modelo inicial em [!DNL Create]. Os [modelos iniciais](/help/user-guide/templates/starter-templates.md) fornecem uma maneira rápida de começar com um design padrão, enquanto um modelo personalizado permite que você use seus designs e seu layout exclusivos.
 
@@ -90,7 +92,7 @@ Você [personaliza seu modelo](customize-template.md) para uso no GenStudio for 
 
 ## Gerenciar modelos
 
-A galeria _[!DNL Templates]_&#x200B;exibe seu inventário de modelos personalizados para gerar experiências no GenStudio for Performance Marketing.
+A galeria _[!DNL Templates]_exibe seu inventário de modelos personalizados para gerar experiências no GenStudio for Performance Marketing.
 
 ### Pesquisar modelos
 
@@ -113,7 +115,7 @@ Antes de carregar um modelo, verifique se ele está totalmente preparado e pront
 
 **Para adicionar um modelo**:
 
-1. Em _[!DNL Content]_, selecione a seção **[!UICONTROL Modelos do HTML]**&#x200B;na barra superior.
+1. Em _[!DNL Content]_, selecione a seção **[!UICONTROL Modelos do HTML]**na barra superior.
 
 1. Clique em **[!UICONTROL + Adicionar modelo]**.
 

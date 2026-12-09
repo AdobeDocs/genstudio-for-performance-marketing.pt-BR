@@ -29,123 +29,72 @@ level_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '414'
+source-wordcount: '456'
 ht-degree: 1%
 ---
 # Adobe GenStudio for Performance Marketing [!DNL Content]
 
 O GenStudio for Performance Marketing [!DNL Content] fornece um local central para armazenar, localizar e compartilhar todos os ativos, experiências e modelos aprovados pela marca. Você pode editar e remixar conteúdo, obter insight sobre uso e sentimento de conteúdo e atualizar e redefinir os ativos existentes usando IA gerativa.
 
+Se o controle de acesso baseado em projeto estiver habilitado, verifique o [projeto ativo](/help/user-guide/work-with-projects.md) antes de navegar ou gerenciar o conteúdo de escopo de projeto. A associação ao projeto não dá acesso automático a cada item ou permissão para cada tarefa. Verifique o acesso ao item se o conteúdo esperado não estiver disponível.
+
 ## Casos de uso do [!DNL Content]
 
-<table style="table-layout:fixed">
-
-<tr style="border: 0;">
-
-   <td align="center" valign="top" width="100">
-
-      <a href="../content/manage-assets.md#search">
-
-         <img alt="lente de aumento" src="../../assets/icons/icon-search.png">
-
-      </a>
-
-      <p>
-
-         <a href="../content/manage-assets.md#search-content">
-
-         <strong>Localizar conteúdo</strong>
-
-         </a>
-
-      </p>
-
-   </td>
-
-   <td align="center" valign="top" width="100">
-
-      <a href="../content/manage-assets.md">
-
-         <img alt="imagens com sinal de mais" src="../../assets/icons/icon-addContent.png">
-
-      </a>
-
-      <p>
-
-         <a href="../content/manage-assets.md">
-
-         <strong>Adicionar ativos</strong>
-
-         </a>
-
-      </p>
-
-   </td>
-
-   <td align="center" valign="top" width="100">
-
-      <a href="../content/asset-details.md#edit-in-express">
-
-         <img alt="Editar no Adobe Express" src="../../assets/icons/icon-editExpress.png">
-
-      </a>
-
-      <p>
-
-         <a href="../content/asset-details.md#edit-in-express">
-
-         <strong>Editar ativos no Adobe Express</strong>
-
-         </a>
-
-      </p>
-
-   </td>
-
-   <td align="center" valign="top" width="100">
-
-      <a href="../templates/customize-template.md">
-
-         <img alt="raio parafuso no ativo" src="../../assets/icons/icon-template.png">
-
-      </a>
-
-      <p>
-
-         <a href="../templates/customize-template.md">
-
-         <strong>Personalizar um modelo</strong>
-
-         </a>
-
-      </p>
-
-   </td>
-
-   <td align="center" valign="top" width="100">
-
-      <a href="../templates/use-templates.md">
-
-         <img alt="raio parafuso no ativo com sinal de mais" src="../../assets/icons/icon-addTemplate.png">
-
-      </a>
-
-      <p>
-
-         <a href="../templates/use-templates.md#upload-a-template">
-
-         <strong>Carregar modelo</strong>
-
-         </a>
-
-      </p>
-
-   </td>
-
-</tr>
-
+<table style="table-layout:fixed">
+<tr style="border: 0;">
+   <td align="center" valign="top" width="100">
+      <a href="../content/manage-assets.md#search">
+         <img alt="lente de aumento" src="../../assets/icons/icon-search.png">
+      </a>
+      <p>
+         <a href="../content/manage-assets.md#search-content">
+         <strong>Localizar conteúdo</strong>
+         </a>
+      </p>
+   </td>
+   <td align="center" valign="top" width="100">
+      <a href="../content/manage-assets.md">
+         <img alt="imagens com sinal de mais" src="../../assets/icons/icon-addContent.png">
+      </a>
+      <p>
+         <a href="../content/manage-assets.md">
+         <strong>Adicionar ativos</strong>
+         </a>
+      </p>
+   </td>
+   <td align="center" valign="top" width="100">
+      <a href="../content/asset-details.md#edit-in-express">
+         <img alt="Editar no Adobe Express" src="../../assets/icons/icon-editExpress.png">
+      </a>
+      <p>
+         <a href="../content/asset-details.md#edit-in-express">
+         <strong>Editar ativos no Adobe Express</strong>
+         </a>
+      </p>
+   </td>
+   <td align="center" valign="top" width="100">
+      <a href="../templates/customize-template.md">
+         <img alt="raio parafuso no ativo" src="../../assets/icons/icon-template.png">
+      </a>
+      <p>
+         <a href="../templates/customize-template.md">
+         <strong>Personalizar um modelo</strong>
+         </a>
+      </p>
+   </td>
+   <td align="center" valign="top" width="100">
+      <a href="../templates/use-templates.md">
+         <img alt="raio parafuso no ativo com sinal de mais" src="../../assets/icons/icon-addTemplate.png">
+      </a>
+      <p>
+         <a href="../templates/use-templates.md#upload-a-template">
+         <strong>Carregar modelo</strong>
+         </a>
+      </p>
+   </td>
+</tr>
 </table>
 
 ## Recursos do [!DNL Content]

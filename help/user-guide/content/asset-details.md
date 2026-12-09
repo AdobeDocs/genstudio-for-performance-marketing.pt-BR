@@ -45,9 +45,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '732'
+source-wordcount: '767'
 ht-degree: 1%
 ---
 # Detalhes do ativo
@@ -55,6 +55,8 @@ ht-degree: 1%
 O Adobe GenStudio for Performance Marketing armazena conteúdo aprovado com metadados avançados para detecção e rastreamento de desempenho.
 
 Cada ativo (incluindo experiências e modelos) associou _detalhes_ (metadados) que ajudam a identificar, rastrear, usar e aprender com o desempenho do conteúdo.
+
+Se o controle de acesso baseado em projeto estiver habilitado, verifique o [projeto ativo](/help/user-guide/work-with-projects.md) e seu acesso ao item antes de alterar seus metadados editáveis. O conteúdo ausente pode indicar um contexto de projeto ou um problema de acesso, sem a ausência de metadados.
 
 **Para exibir detalhes do ativo**:
 
@@ -102,7 +104,7 @@ Ao [carregar um ativo](/help/user-guide/content/manage-assets.md#add-assets), vo
 
 1. Clique em **[!UICONTROL Editar detalhes]** (lápis) para editar os metadados do ativo, da experiência ou do modelo.
 
-   Quanto mais detalhes você fornecer, mais conhecerá os recursos avançados do GenStudio for Performance Marketing. Selecione um ou mais detalhes na lista ou insira um novo, onde aplicável, como com palavras-chave. Cada detalhe adicionado aparece abaixo da lista. Clique em **`x`** para remover um detalhe.
+   Quanto mais detalhes você fornecer, mais conhecerá os recursos avançados do GenStudio for Performance Marketing. Select um ou mais detalhes da lista ou insira um novo, quando aplicável, como com palavras-chave. Cada detalhe adicionado aparece abaixo da lista. Clique em **`x`** para remover um detalhe.
 
 ### Detalhes de metadados
 
