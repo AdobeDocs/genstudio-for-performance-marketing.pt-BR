@@ -36,16 +36,18 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 621f137c2c71c8ab6188c438f877eb3b3e457beb
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: 1155
-ht-degree: 10%
-
+source-wordcount: '1366'
+ht-degree: 8%
 ---
-
 # Funções e permissões do usuário
 
 A criação e a implantação de campanhas de marketing modernas exigem a colaboração entre as partes interessadas com diferentes responsabilidades e conjuntos de habilidades. _Funções do usuário_ controlam o acesso das partes interessadas aos vários recursos da GenStudio for Performance Marketing. Sua função de usuário atribuída determina as tarefas que você pode executar usando essa plataforma. Um administrador de sistema do Adobe atribui você a uma função no perfil de produto do GenStudio no Adobe Admin Console. O email de boas-vindas identifica a função atribuída.
+
+>[!NOTE]
+>
+>As descrições administrativas e as tabelas de permissões padrão nesta página descrevem as organizações sem controle de acesso baseado em projeto. Para organizações habilitadas, revise também o [Contexto e acesso do projeto](#project-access). Não use as descrições herdadas como um modelo de autorização completo com escopo de projeto.
 
 >[!NOTE]
 >
@@ -73,7 +75,7 @@ _Os direitos_ concedem permissão para executar tarefas específicas e acessar r
 
 Três tipos de funções de usuário do GenStudio for Performance Marketing oferecem suporte a essa diversidade de funções organizacionais. Os direitos são personalizados para cada um desses tipos de usuários e oferecem suporte às responsabilidades de cada usuário na organização de marketing. Esses três tipos de função de usuário são:
 
-* **Os editores do GenStudio** usam os recursos de IA gerativa da GenStudio for Performance Marketing para criar ativos de campanha de marketing, solicitar revisão e aprovação de conteúdo e publicar rascunhos aprovados desse conteúdo. Todos os usuários do GenStudio for Performance Marketing podem acessar e usar um ativo depois que seu editor o salvar em [!DNL Content]. Os editores do GenStudio são usuários avançados no GenStudio for Performance Marketing.
+* **os editores do GenStudio** usam o [!DNL GenStudio for Performance Marketing] para criar ativos de campanha de marketing, solicitar revisão e aprovação de conteúdo e publicar rascunhos aprovados desse conteúdo. Em organizações com controle de acesso baseado em projeto, salvar um ativo em [!DNL Content] não o torna disponível para todos os usuários na organização. Editores são usuários avançados no [!DNL GenStudio for Performance Marketing].
 
 * **Os colaboradores do GenStudio** são o maior número de usuários do GenStudio for Performance Marketing. Os colaboradores podem visualizar e aprovar o conteúdo e são uma parte essencial do fluxo de trabalho, garantindo que o conteúdo gerado corresponda às necessidades e padrões da sua organização. Os colaboradores do GenStudio são _usuários colaboradores_ no GenStudio for Performance Marketing.
 
@@ -81,7 +83,7 @@ Três tipos de funções de usuário do GenStudio for Performance Marketing ofer
 
 ### editores do GenStudio
 
-Os _editores_ ou criadores de conteúdo têm as permissões principais necessárias para criar ativos do GenStudio for Performance Marketing [!DNL Brands], [!DNL Campaigns] e [!DNL Content]. Esses usuários avançados também podem editar e excluir os ativos que criaram. O GenStudio for Performance Marketing oferece suporte à criação rápida de centenas de conteúdo. Esses usuários podem gerar fragmentos de conteúdo ou experiências inteiras que orquestram partes distintas de conteúdo aprovado para atender às necessidades de campanhas de marketing específicas.
+_Editores_ ou criadores de conteúdo, usam as diretrizes da marca e os recursos de campanha para criar ativos e experiências de marketing. A função do produto não concede permissões de criação ou publicação de marca. O [!DNL GenStudio for Performance Marketing] oferece suporte à criação rápida de centenas de conteúdo. Esses usuários podem gerar fragmentos de conteúdo ou experiências inteiras que orquestram conteúdo aprovado para campanhas de marketing específicas.
 
 Os editores interagem com as tecnologias de IA gerativa da GenStudio for Performance Marketing por meio de _prompts_. A gaveta de prompts na Tela fornece ferramentas para colocar prompts no contexto das diretrizes de uma campanha específica. Como resultado, a qualidade e o sucesso do conteúdo gerado dependem parcialmente da qualidade das diretrizes de marca que sua organização carregou e da especificidade do seu prompt. Consulte [Gravar prompts efetivos](effective-prompts.md).
 
@@ -99,7 +101,7 @@ A tabela a seguir exibe as permissões padrão do editor:
 | [!DNL Reviews and approvals] | sim | sim | sim | sim |
 | [!DNL Templates] | não | não | não | sim |
 
-Os gerentes de sistema da GenStudio podem dar permissão aos editores para editar e excluir um [!DNL Brand].
+Em organizações sem controle de acesso baseado em projeto, os gerentes de sistema da GenStudio podem dar permissão aos editores para editar e excluir um [!DNL Brand].
 
 ### Colaboradores da GenStudio
 
@@ -141,3 +143,20 @@ A tabela a seguir exibe as permissões padrão do gerenciador de sistemas:
 Os gerentes de sistema também podem fazer upload de modelos.
 
 Consulte [Introdução ao Adobe GenStudio for Performance Marketing](get-started.md) para obter uma visão geral das tarefas de configuração preliminares.
+
+## Contexto e acesso do projeto {#project-access}
+
+Para organizações com controle de acesso baseado em projeto ativado, diferencie a função do produto do acesso a um projeto ou a um item específico. A função do produto descreve os recursos do produto; o acesso ao projeto e ao item fornece o contexto para o trabalho que você pode executar. Não use as tabelas padrão acima como uma descrição completa das permissões no escopo do projeto.
+
+Analise esses conceitos de acesso distintos com o administrador:
+
+| Conceito | O que verificar |
+| --- | --- |
+| Direitos do produto | Se o usuário tem acesso a [!DNL GenStudio for Performance Marketing]. |
+| Função do produto | A função de Gerente de Sistema, Editor ou Colaborador do usuário. |
+| Acesso e função do projeto | Os projetos que o usuário pode acessar e as permissões desejadas em cada projeto. |
+| Acesso ao item | Acesso ao recurso específico necessário para a tarefa. |
+
+Os gerentes de sistema podem criar e publicar diretrizes de marca em qualquer projeto que possam acessar. Os usuários podem ver marcas publicadas nos projetos para os quais são convidados. Isso não torna as marcas disponíveis para usuários fora desses projetos.
+
+Se um projeto, item ou tarefa não estiver disponível, peça ao administrador para verificar o acesso aplicável. Consulte [Trabalhar com projetos](work-with-projects.md) para obter orientação diária e [Migrar para o controle de acesso baseado em projeto](migrate-project-access-control.md) para preparação de administrador.

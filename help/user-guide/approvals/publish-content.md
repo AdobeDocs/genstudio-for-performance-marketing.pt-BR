@@ -23,14 +23,16 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '361'
+source-wordcount: '394'
 ht-degree: 0%
 ---
 # Publicar conteúdo aprovado
 
 A etapa final da criação de conteúdo aprovado e alinhado à marca é salvá-lo em [!DNL Content] com metadados apropriados. Você (o editor de conteúdo ou criador) pode finalizar o ativo aprovado publicando-o em [!DNL Content].
+
+Se o controle de acesso baseado em projeto estiver ativado, verifique o projeto do rascunho antes de salvar o conteúdo aprovado. Consulte [Trabalhar com projetos](/help/user-guide/work-with-projects.md).
 
 Quando todos os aprovadores designados aprovarem um rascunho, o status do rascunho será alterado para **Aprovado**. O Adobe GenStudio for Performance Marketing exibe o pop-up _Variantes aprovadas prontas para publicação_ na Tela do editor.
 
@@ -52,7 +54,7 @@ Você pode então finalizar o rascunho publicando-o em [!DNL Content] com os met
 
 ## Após a publicação
 
-Todos os usuários do GenStudio for Performance Marketing podem acessar ativos ou experiências aprovados no [!DNL Content]. O painel _Detalhes do ativo_ identifica o histórico de carregamento e aprovação do ativo. Esses atributos identificam o conteúdo salvo:
+Quando o controle de acesso baseado em projeto está habilitado, a publicação no [!DNL Content] não concede acesso a todos os usuários na organização. Verifique o projeto do público-alvo desejado e o acesso ao item. O painel _Detalhes do ativo_ identifica o histórico de carregamento e aprovação do ativo. Esses atributos identificam o conteúdo salvo:
 
 * **[!UICONTROL Criado por]**: identifica o usuário do GenStudio que carregou o ativo ou a experiência.
 * **[!UICONTROL Histórico de Aprovação]**: Identifica a data e a hora da aprovação e o aprovador.

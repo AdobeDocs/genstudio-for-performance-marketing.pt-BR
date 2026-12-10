@@ -37,14 +37,16 @@ topic_v2:
     internal-label: Metadata
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '1546'
+source-wordcount: '1592'
 ht-degree: 1%
 ---
 # Gerenciar ativos e experiências
 
 O Adobe GenStudio for Performance Marketing [!DNL Content] simplifica e aprimora o gerenciamento de ativos aprovados pela marca para uso e reutilização em sua jornada de marketing digital.
+
+Se o controle de acesso baseado em projeto estiver habilitado, [selecione o projeto pretendido](/help/user-guide/work-with-projects.md) antes de carregar ou gerenciar o conteúdo com escopo de projeto. Confirme seu acesso ao item antes de editá-lo ou excluí-lo. Selecionar um repositório externo é uma operação separada da seleção de um projeto; siga os requisitos de acesso desse repositório.
 
 ## Galeria [!DNL Content]
 
@@ -70,7 +72,7 @@ Se determinadas opções de filtro não estiverem visíveis, isso indicará que 
 
 1. Em _[!DNL Content]_, selecione a seção **[!UICONTROL Assets]**.
 
-1. Selecione um repositório de ativos na lista **[!UICONTROL Local]** ou verifique se você está observando o repositório de ativos correto. `GenStudio assets` é o repositório padrão.
+1. Select um repositório de ativos da lista **[!UICONTROL Local]** ou verifique se você está observando o repositório de ativos correto. `GenStudio assets` é o repositório padrão.
 
    >[!IMPORTANT]
    >
@@ -82,7 +84,7 @@ Se determinadas opções de filtro não estiverem visíveis, isso indicará que 
 
    Quanto mais você limitar sua pesquisa, menos opções de filtro estarão disponíveis. Clique em **[!UICONTROL Limpar tudo]** para remover todos os filtros.
 
-1. Selecione um ativo para obter uma visualização completa e uma lista de detalhes.
+1. Select um ativo para obter uma visualização completa e uma lista de detalhes.
 
    Clique em **[!UICONTROL Baixar]** (seta para baixo) para usar o ativo na sua estação de trabalho local.
 
@@ -92,7 +94,7 @@ Por padrão, os ativos adicionados a [!DNL Content] por meio do processo [!DNL C
 
 A lista **[!UICONTROL Local]** acima da galeria _[!UICONTROL Assets]_ à direita permite selecionar entre repositórios conectados do Adobe Experience Manager (AEM) [!DNL Assets Content Hub].
 
-![Lista de locais de repositórios](/help/assets/content-location-selection.png "Selecione um repositório de conteúdo"){width="350"}
+![Lista de locais de repositórios](/help/assets/content-location-selection.png "Select a content repository"){width="350"}
 
 Quando você seleciona um repositório do AEM, a galeria mostra um inventário de ativos desse repositório, permitindo que você aproveite os ativos aprovados desses repositórios como entradas para a criação de conteúdo. As opções de filtro são alteradas para refletir as categorias configuradas em [!DNL AEM Assets Content Hub].
 
@@ -136,7 +138,7 @@ Ao adicionar ativos a [!DNL Content], eles são armazenados no repositório `Gen
 
 4. Para facilitar a descoberta, adicione detalhes opcionais, como _Nome da marca_, _Personas_, _Região_ e _Palavras-chave_, na seção **Mais detalhes**.
 
-   Quanto mais detalhes você fornecer, mais conhecerá os recursos avançados do GenStudio for Performance Marketing. Selecione um ou mais detalhes na lista ou insira um novo, onde aplicável, como com palavras-chave. Cada detalhe adicionado aparece abaixo da lista. Clique em **`x`** para remover um detalhe.
+   Quanto mais detalhes você fornecer, mais conhecerá os recursos avançados do GenStudio for Performance Marketing. Select um ou mais detalhes da lista ou insira um novo, quando aplicável, como com palavras-chave. Cada detalhe adicionado aparece abaixo da lista. Clique em **`x`** para remover um detalhe.
 
    Todos os detalhes adicionados se aplicam a todos os ativos adicionados nesta ação.
 
@@ -223,16 +225,16 @@ Critérios para aprimorar imagens com o recurso [!DNL Edit in Adobe Express]:
 
 1. Quando estiver satisfeito com a imagem atualizada, clique em **[!UICONTROL Salvar uma cópia]** no canto superior direito.
 
-1. Selecione o formato de arquivo (JPG ou PNG) e clique em **[!UICONTROL Salvar uma cópia]**.
+1. Select o formato de arquivo—JPG ou PNG—e clique em **[!UICONTROL Salvar uma cópia]**.
 
 1. No pop-up _[!UICONTROL Salvar uma cópia do ativo]_, atualize o **[!UICONTROL Nome do ativo]**.
 
-   - Selecione **[!UICONTROL Mesmos detalhes que o ativo original]** para transferir os detalhes do ativo para a nova imagem.
+   - Select **[!UICONTROL Mesmos detalhes que o ativo original]** para transferir os detalhes do ativo para a nova imagem.
 
    - Expanda a seção **[!UICONTROL Mais detalhes]** para atualizar as diretrizes e outros metadados.
 
    >[!TIP]
    >
-   >Quanto mais detalhes você fornecer, mais conhecerá os recursos avançados do GenStudio for Performance Marketing. Selecione um ou mais detalhes na lista ou insira um novo, onde aplicável, como com palavras-chave. Cada detalhe adicionado aparece abaixo da lista. Clique em **`x`** para remover um detalhe.
+   >Quanto mais detalhes você fornecer, mais conhecerá os recursos avançados do GenStudio for Performance Marketing. Select um ou mais detalhes da lista ou insira um novo, quando aplicável, como com palavras-chave. Cada detalhe adicionado aparece abaixo da lista. Clique em **`x`** para remover um detalhe.
 
 1. Clique em **[!UICONTROL Salvar]**.

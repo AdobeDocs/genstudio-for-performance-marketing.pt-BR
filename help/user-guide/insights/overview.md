@@ -43,14 +43,16 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 7cc0712af8eb648d4981d1cc0030bc60038796e9
 workflow-type: tm+mt
-source-wordcount: '1002'
+source-wordcount: '1061'
 ht-degree: 0%
 ---
 # Adobe GenStudio for Performance Marketing Insights
 
 O Adobe GenStudio for Performance Marketing [!DNL Insights] fornece análises e insights avançados sobre o desempenho do conteúdo que podem ajudá-lo a tomar decisões orientadas por dados.
+
+Se o controle de acesso baseado em projeto estiver ativado, selecione o projeto cujo desempenho você deseja explorar. Em exibições de escopo de projeto, use contas conectadas atribuídas a esse projeto ou disponíveis em [!DNL GenStudio for Performance Marketing]. Verifique os filtros de relatório e os intervalos de datas. As atribuições de conta conectadas se aplicam ao Insights e ao Ativate. A disponibilidade da exibição pode variar de acordo com a experiência habilitada de sua organização. Consulte [Contas conectadas entre projetos](/help/user-guide/work-with-projects.md#connected-accounts-across-projects).
 
 No painel [!DNL Insights], é possível:
 

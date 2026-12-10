@@ -49,20 +49,20 @@ topic_v2:
     internal-label: Accessibility
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 8565bb7f27db5d641613d56e5767882dcaaf60ae
+source-git-commit: 7cc0712af8eb648d4981d1cc0030bc60038796e9
 workflow-type: tm+mt
-source-wordcount: 909
-ht-degree: 71%
-
+source-wordcount: '985'
+ht-degree: 60%
 ---
-
 # GenStudio for Performance Marketing [!DNL Create]
 
 O GenStudio for Performance Marketing [!DNL Create] aproveita o potencial do Adobe GenAI para capacitar profissionais de marketing e equipes distribuídas a criar experiências de alto desempenho na marca.
 
+Se o controle de acesso baseado em projeto estiver habilitado, [selecione o projeto](/help/user-guide/work-with-projects.md) antes de escolher recursos e gerar conteúdo. Os rascunhos existentes na tela do Adobe Express são mantidos por meio da migração de armazenamento. Rascunhos existentes de experiências criadas com modelos do HTML não são mantidos e não estão mais disponíveis após a migração do armazenamento. Para retomar um rascunho atribuído na tela do Adobe Express, use o projeto associado a ele. Para um rascunho retido rotulado como [!UICONTROL Não atribuído], consulte [Atribuir um rascunho existente a um projeto](/help/user-guide/work-with-projects.md#assign-an-existing-draft-to-a-project).
+
 ![Criar página inicial](/help/assets/create-home.png){width="600" zoomable="yes"}
 
-A página inicial do [!DNL Create] está organizada em seções de canal—_Mídia própria_, _Mídia paga_ e _Conteúdo_—e uma seção _Recentes_ que exibe todos os seus rascunhos recentes e conteúdo publicado. Cada seção de canal permite a criação de conteúdo para esse conjunto específico de canais. Por exemplo, vá para a seção _Mídia própria_ para começar a criar um email ou banner.
+A página inicial [!DNL Create] está organizada em seções de canal—_Mídia própria_, _Mídia paga_ e _Conteúdo_—e uma seção _Recentes_ para rascunhos recentes e conteúdo publicado disponível para você. Cada seção de canal permite a criação de conteúdo para esse conjunto específico de canais. Por exemplo, vá para a seção _Mídia própria_ para começar a criar um email ou banner.
 
 Com o [!DNL Create], você pode gerar conteúdo para os seguintes canais:
 

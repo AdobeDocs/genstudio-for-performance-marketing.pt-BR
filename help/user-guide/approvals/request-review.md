@@ -20,16 +20,17 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '950'
+source-wordcount: '960'
 ht-degree: 0%
 ---
 # Solicitar revisão e aprovação
 
 Pronto para convidar seus colegas de trabalho para revisar um ativo ou experiência que você criou? Você pode convidar as partes interessadas a contribuir com feedback sobre um rascunho do conteúdo com a meta final de aprovação. Somente aprovadores designados podem aprovar o conteúdo, mas todos os revisores podem adicionar e acessar comentários de revisão.
 
-Se você tiver criado um ativo ou uma experiência, poderá pedir a outras pessoas na cadeia de aprovação da organização que revisem e comentem o seu trabalho. Embora qualquer membro da organização da GenStudio for Performance Marketing possa revisar um rascunho, somente os aprovadores designados podem comentar ou aprovar um rascunho.
+Se você tiver criado um ativo ou uma experiência, poderá solicitar que outras pessoas na cadeia de aprovação da organização revisem seu trabalho. Confirme se os participantes desejados podem acessar o rascunho e executar as tarefas de revisão atribuídas.
+Se o controle de acesso baseado em projeto estiver ativado, verifique o projeto dos participantes e o acesso preliminar antes de solicitar a revisão. Consulte [Trabalhar com projetos](/help/user-guide/work-with-projects.md).
 
 ## Iniciar uma solicitação de aprovação
 
@@ -39,13 +40,13 @@ Depois de gerar um ativo ou uma experiência, você pode solicitar sua revisão 
 
 1. Clique no botão **[!UICONTROL Enviar para aprovação]** na barra de menu superior da Tela.
 
-   A janela pop-up _Enviar para aprovação_ é aberta e identifica o rascunho para o qual você está solicitando uma revisão. Se você gerar várias variantes, a Tela inteira será enviada para revisão.
+   A janela pop-up *Enviar para aprovação* é aberta e identifica o rascunho para o qual você está solicitando uma revisão. Se você gerar várias variantes, a Tela inteira será enviada para revisão.
 
-1. (Opcional) Selecione o campo _Título_ para alterar o título do rascunho, se necessário. Os títulos de rascunho devem ser descritivos, informativos e focalizar o objetivo da revisão.
+1. (Opcional) Select o campo *Título* para alterar o título do rascunho, se necessário. Os títulos de rascunho devem ser descritivos, informativos e focalizar o objetivo da revisão.
 
    Alterar o título aqui também altera o título subjacente da experiência de rascunho.
 
-1. Selecione aprovadores e revisores. Quando você começa a digitar, o campo **[!UICONTROL Aprovador]** preenche automaticamente o nome de usuário do aprovador na lista de usuários com permissões de exibição e aprovação do GenStudio for Performance Marketing.
+1. Aprovadores e revisores do Select. Quando você começa a digitar, o campo **[!UICONTROL Aprovador]** preenche automaticamente o nome de usuário do aprovador na lista de usuários com permissões de exibição e aprovação do GenStudio for Performance Marketing.
 
    O botão **[!UICONTROL Enviar]** será habilitado depois que você tiver inserido pelo menos um nome de aprovador.
 
@@ -57,7 +58,7 @@ Depois de gerar um ativo ou uma experiência, você pode solicitar sua revisão 
 
 ## Painel de aprovação
 
-O painel _Aprovação_ fornece informações de status atuais sobre o fluxo de trabalho de revisão assim que você inicia uma solicitação de aprovação. Nesse painel, é possível:
+O painel *Aprovação* fornece informações de status atuais sobre o fluxo de trabalho de revisão assim que você inicia uma solicitação de aprovação. Nesse painel, é possível:
 
 * Adicionar ou remover participantes da revisão.
 * Adicione ou altere uma mensagem para revisores.
@@ -78,17 +79,17 @@ O Workfront Proof fornece aos editores de conteúdo duas opções principais par
 
 1. Clique em **[!UICONTROL Solicitar aprovação]** da Tela.
 
-   O pop-up _Solicitar aprovação_ é aberto.
+   O pop-up *Solicitar aprovação* é aberto.
 
 1. (Opcional) Adicione um título para sua solicitação de revisão no campo **[!UICONTROL Título]**.
 
-1. Selecione **[!UICONTROL Convidar pessoas]**.
+1. Select **[!UICONTROL Convidar pessoas]**.
 
 1. Insira o nome de usuário participante ou o endereço de email no campo **[!UICONTROL Adicionar nomes ou emails]**.
 
    Os nomes dos membros da organização aparecem como opções à medida que você insere texto.
 
-1. Selecione um nome de participante e escolha sua função: aprovador ou revisor. Por padrão, os participantes recebem a função de aprovador.
+1. Select um nome de participante e selecione sua função: aprovador ou revisor. Por padrão, os participantes recebem a função de aprovador.
 
 1. (Opcional) Em **[!UICONTROL Configurações]**, atribua uma data de vencimento para uma decisão de revisão. Essa data não é imposta, mas lembra aos revisores o intervalo de tempo esperado.
 
@@ -102,15 +103,15 @@ O Workfront Proof fornece aos editores de conteúdo duas opções principais par
 
 1. Clique em **[!UICONTROL Solicitar aprovação]** da Tela.
 
-   O pop-up _Solicitar aprovação_ é aberto.
+   O pop-up *Solicitar aprovação* é aberto.
 
 1. (Opcional) Adicione um título para sua solicitação de revisão no campo **[!UICONTROL Título]**.
 
-1. Selecione um projeto do Workfront Proof no menu suspenso **[!UICONTROL Projeto]**.
+1. Select um projeto do Workfront Proof no menu suspenso **[!UICONTROL Projeto]**.
 
-1. Selecione um modelo no menu suspenso **[!UICONTROL Usar modelo]**.
+1. Select um modelo do menu suspenso **[!UICONTROL Usar modelo]**.
 
-   O pop-up _Solicitar aprovação_ é aberto, exibindo participantes predeterminados e estágios de revisão. Os administradores do Workfront Proof criam modelos de aprovação e os atribuem a projetos do Workfront. O projeto selecionado determina as opções de modelo e os campos exibidos na janela pop-up _Solicitar aprovação_.
+   O pop-up *Solicitar aprovação* é aberto, exibindo participantes predeterminados e estágios de revisão. Os administradores do Workfront Proof criam modelos de aprovação e os atribuem a projetos do Workfront. O projeto selecionado determina as opções de modelo e os campos exibidos na janela pop-up *Solicitar aprovação*.
 
 1. (Opcional) É possível editar o modelo para uso nesse fluxo de trabalho de aprovação específico.
 
@@ -134,11 +135,11 @@ Os ciclos de revisão e aprovação são iterativos. Os revisores sugerem altera
 
 1. Clique no botão **[!UICONTROL Solicitar nova aprovação]**, na parte superior direita da Tela de Pintura.
 
-   O pop-up _Solicitar nova aprovação_ é aberto, exibindo os mesmos campos que o pop-up _Solicitar aprovação_. O status de cada estágio é exibido (pendente ou ainda não iniciado).
+   O pop-up *Solicitar nova aprovação* é aberto, exibindo os mesmos campos que o pop-up *Solicitar aprovação*. O status de cada estágio é exibido (pendente ou ainda não iniciado).
 
 1. (Opcional) Convide novos revisores ou exclua os atualmente atribuídos.
 
-1. (Opcional) Em _Configurações_, edite a data de vencimento ou adicione uma mensagem.
+1. (Opcional) Em *Configurações*, edite a data de vencimento ou adicione uma mensagem.
 
 1. Clique em **[!UICONTROL Enviar]**.
 

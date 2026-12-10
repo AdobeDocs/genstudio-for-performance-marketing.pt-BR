@@ -31,18 +31,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8e0898054576454bad9ecdbd1a48b17f955e138
+source-git-commit: 7cc0712af8eb648d4981d1cc0030bc60038796e9
 workflow-type: tm+mt
-source-wordcount: 1526
+source-wordcount: '1669'
 ht-degree: 2%
-
 ---
-
 # GenStudio for Performance Marketing [!DNL Brands]
 
 Uma marca distingue uma organização, produto, serviço ou conceito de outras. Alguns aspectos de uma marca são objetivos, como um logotipo, enquanto outros são subjetivos, como o tom de voz.
 
 A GenStudio for Performance Marketing usa as diversas informações da marca do seu [!DNL Brand], faz parceria com elas com informações do [!DNL Product] e do [!DNL Persona] e cria uma identidade de marca abrangente. Essa identidade de marca é usada para informar a criação de conteúdo na marca usando a tecnologia de IA gerativa da Adobe.
+
+Com o controle de acesso baseado em projetos, os gerentes de sistema podem criar e publicar diretrizes de marca em qualquer projeto que possam acessar. Os usuários podem navegar pelas marcas publicadas nos projetos para os quais são convidados, não apenas no projeto ativo. Procurar uma marca não a adiciona automaticamente ao projeto atual. Não é necessário o antigo procedimento de configuração de permissões de marca. Consulte [Trabalhar com projetos](/help/user-guide/work-with-projects.md).
 
 ## Gerenciar marcas
 
@@ -55,6 +55,14 @@ Você deve [publicar um [!DNL Brand]](/help/user-guide/guidelines/add-guidelines
 As marcas publicadas podem ser editadas (as alterações são disponibilizadas imediatamente), duplicadas ou não publicadas. Somente [!DNL brands] publicado pode ser usado para criar e validar conteúdo. Consulte [Adicionar diretrizes](/help/user-guide/guidelines/add-guidelines.md#manage-brands).
 
 Os [!DNL Brands] excluídos são arquivados por 30 dias e podem ser recuperados dentro desse período.
+
+## Compartilhamento de marcas entre projetos
+
+Para organizações com controle de acesso baseado em projeto, adicione uma referência para compartilhar uma marca acessível com o projeto atual. Isso associa a marca ao projeto de destino sem movê-lo do projeto de origem.
+
+No projeto de destino, abra **[!UICONTROL Marcas]** e escolha **[!UICONTROL Todas as marcas]** no grupo **[!UICONTROL Todos os projetos]** na lista suspensa de filtros. Abra o menu **[!UICONTROL Mais ações]** do cartão de marca e selecione **[!UICONTROL Adicionar referência]**.
+
+Consulte [Compartilhar uma marca com o projeto atual](/help/user-guide/work-with-projects.md#share-a-brand-with-the-current-project) para ver o procedimento ilustrado.
 
 ## Diretrizes de marcas
 
@@ -76,7 +84,7 @@ A tabela a seguir mostra cada categoria das diretrizes e exemplos de diretrizes 
 
 | Categoria de diretriz | Descrição | Práticas recomendadas |
 | ------------------| :---------- | :---------- |
-| [!UICONTROL Tom de voz] | A personalidade da marca expressa através de comunicação escrita | Use palavras descritivas para transmitir claramente a emoção e o tom da marca. <br>_Exemplos_: &quot;genuíno&quot;, &quot;divertido&quot;<br><br>Seja conciso (3-6 diretrizes) e concentre-se nos principais atributos de voz da marca.<br><br>Selecione palavras/frases consistentes em todos os canais de comunicação para criar uma identidade de marca coerente. |
+| [!UICONTROL Tom de voz] | A personalidade da marca expressa através de comunicação escrita | Use palavras descritivas para transmitir claramente a emoção e o tom da marca. <br>_Exemplos_: &quot;genuíno&quot;, &quot;divertido&quot;<br><br>Seja conciso (3-6 diretrizes) e concentre-se nos principais atributos de voz da marca.<br><br>Palavras/frases do Select consistentes em todos os canais de comunicação para criar uma identidade de marca coerente. |
 | [!UICONTROL Valores da marca] | Princípios que impulsionam a cultura da marca, a experiência do cliente e as estratégias de negócios | Use palavras descritivas para transmitir a missão, a visão e as necessidades do público-alvo da marca. <br>_Exemplos_: &quot;autenticidade&quot;, &quot;inspirador&quot;, &quot;progressivo&quot;<br><br>Seja conciso (3-6 diretrizes) e concentre-se nos valores/temas principais da marca. |
 | [!UICONTROL Diretrizes editoriais] | Diretrizes de comunicação que definem as práticas recomendadas para criar mensagens de marca | Use frases positivas (5-10 diretrizes) para estabelecer uma base sólida.<br>_Exemplos_: &quot;Use uma linguagem simples e acessível&quot; em vez de &quot;Evite usar jargões&quot;<br><br>Forneça orientações claras e acionáveis. <br>_Exemplos_: &quot;Mantenha as frases abaixo de 20 palavras&quot; em vez de &quot;Seja conciso&quot;<br><br>Reflita o estilo da sua marca, como o uso de preferências específicas de sintaxe. <br>_Exemplos_: &quot;Use um traço eme em vez de dois-pontos&quot;, &quot;Use caso de sentença&quot;<br><br>Crie diretrizes precisas que mantenham a consistência entre as saídas. |
 | [!UICONTROL Restrições editoriais] | Diretrizes de comunicação que definem o que evitar nas mensagens da marca | Use frases negativas diretas (5-10 diretrizes) para especificar o que deve ser evitado. <br>_Exemplo_: &quot;Evite usar...&quot;<br><br>Forneça uma orientação clara e acionável. <br>_Exemplo_: &quot;Evitar perguntas retóricas&quot; |
