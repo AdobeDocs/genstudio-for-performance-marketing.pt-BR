@@ -128,7 +128,7 @@ Quando houver erros, você poderá usar a extensão para atualizar a cópia das 
 
 ### Localizar extensões DAM
 
-As extensões do Gerenciamento de Ativos Digitais (DAM) são encontradas ao selecionar o conteúdo na **seção de parâmetros** de um modelo. Consulte a parte inferior da lista suspensa **Selecionar local** para ver complementos.
+As extensões do Gerenciamento de Ativos Digitais (DAM) são encontradas ao selecionar o conteúdo na **seção de parâmetros** de um modelo. Consulte a parte inferior da lista suspensa **Localização do Select** para ver complementos.
 
 ![Extensões DAM](./dam-ext.png){width="600" zoomable="yes"}
 
@@ -158,8 +158,8 @@ A extensão de Fragmento de Conteúdo no [!DNL GenStudio for Performance Marketi
 1. Na Tela de desenho, clique em um campo de texto editável em uma variante de email gerada.
 1. Clique em **[!UICONTROL Trocar]**.
    ![Trocar texto](./subject-line-swap.png){width="400" zoomable="yes"}
-1. Selecione seu repositório de terceiros. Sua organização controla quais repositórios são exibidos e como a interface do usuário do repositório se comporta.
-1. Selecione a reclamação que deseja usar como texto substituto para o campo.
+1. Select seu repositório de terceiros. Sua organização controla quais repositórios são exibidos e como a interface do usuário do repositório se comporta.
+1. Select a declaração que deseja usar como texto substituto para o campo.
 
 Se estiver satisfeito com o Complemento, você estará pronto para distribuí-lo sem o parâmetro `query`.
 
