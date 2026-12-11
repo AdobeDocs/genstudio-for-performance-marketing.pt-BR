@@ -1,14 +1,6 @@
 ---
 name: polish-release-notes
-description: ""
-notes: refines only newly added
-source-git-commit: ee2875f35035e23e2577adbde5f408702b77d233
-workflow-type: tm+mt
-source-wordcount: '630'
-ht-degree: 0%
-
----
-
+description: 'Passagem de polimento editorial para notas de versão do Adobe GenStudio for Performance Marketing: refina apenas as subseções ### recém-adicionadas no bloco atual ## YYYY.MM {#latest} em help/user-guide/release-notes.md. Tom de redator (benefício-para-frente, energético, mas preciso), 2-3 frases por parágrafo, sem instruções processuais. Preserva os códigos de atalho e links de documento do ExL.'---
 
 # Notas de versão do GenStudio em polonês
 
@@ -81,3 +73,8 @@ Os rascunhos às vezes incluem **linhas em itálico** (`_…_` ou `*…*`) sobre
 
 - [examples.md](examples.md) — padrões antes/depois.
 - [generate-release-notes](../generate-release-notes/SKILL.md) — rascunho, arquivamento, selos do Beta, vinculação.
+source-git-commit: ee2875f35035e23e2577adbde5f408702b77d233
+workflow-type: tm+mt
+source-wordcount: 680
+ht-degree: 0%
+---

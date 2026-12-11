@@ -20,11 +20,9 @@ role_v2:
     internal-label: Developer
 source-git-commit: e5011c95e9536d73b1f09d6bc76bb83f121573cd
 workflow-type: tm+mt
-source-wordcount: 338
+source-wordcount: '338'
 ht-degree: 2%
-
 ---
-
 # Introdução à criação de aplicativos extensíveis
 
 Os _Complementos_ do GenStudio for Performance Marketing são os aplicativos Adobe App Builder criados para estender os recursos do produto para oferecer suporte à criação e validação de conteúdo da sua organização. No ecossistema do GenStudio, os termos aplicativos, extensões e aplicativos extensíveis do App Builder se referem a Complementos.
@@ -35,7 +33,7 @@ A estrutura complementar do GenStudio for Performance Marketing fornece ferramen
 
 Este guia descreve o processo de criação de complementos para personalizar e aprimorar os principais recursos de criação de conteúdo orientado por IA do GenStudio for Performance Marketing.
 
-Os desenvolvedores de aplicativos extensíveis para o GenStudio for Performance Marketing usam a estrutura padrão do conjunto de ferramentas de desenvolvimento de aplicativos corporativos do Adobe CX para desenvolver e implantar aplicativos personalizados ou complementos. O [Adobe App Builder](https://developer.adobe.com/app-builder/) é essencial para esse conjunto de ferramentas de desenvolvimento.
+Os desenvolvedores de aplicativos extensíveis para o GenStudio for Performance Marketing usam a estrutura padrão do conjunto de ferramentas de desenvolvimento de aplicativos do Adobe CX Enterprise para desenvolver e implantar aplicativos personalizados ou complementos. O [Adobe App Builder](https://developer.adobe.com/app-builder/) é essencial para esse conjunto de ferramentas de desenvolvimento.
 
 A criação de complementos inclui estas tarefas de alto nível:
 

@@ -67,7 +67,7 @@ Content creators and marketers can produce brand-consistent email experiences in
 
 ## Emails de várias seções
 
-As experiências de email podem apresentar várias seções, permitindo personalização completa para se alinhar à sua marca e objetivos. [Selecione [!DNL Products] e ativos visuais para cada seção](/help/user-guide/create/create-email-experience.md#add-parameters) e use [prompts estruturados](/help/user-guide/effective-prompts.md#structured-prompts) para criar conteúdo exclusivo. Cada seção suporta um ativo visual.
+As experiências de email podem apresentar várias seções, permitindo personalização completa para se alinhar à sua marca e objetivos. [Select [!DNL Products] e ativos visuais para cada seção](/help/user-guide/create/create-email-experience.md#add-parameters) e use [prompts estruturados](/help/user-guide/effective-prompts.md#structured-prompts) para criar conteúdo exclusivo. Cada seção suporta um ativo visual.
 
 Consulte [personalização de modelos com seções](/help/user-guide/templates/customize-template.md#sections-or-groups) para saber como criar um modelo de várias seções.
 
